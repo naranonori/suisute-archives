@@ -1,0 +1,14 @@
+// マウスオーバー時
+.nav-list-link:hover {
+  background-color: #e6d2c9 !important;
+}
+
+// 現在ページ（通常時）
+.nav-list-link.active {
+  background-color: #e6d2c9 !important;
+}
+
+// 現在ページにマウスを乗せた場合
+.nav-list-link.active:hover {
+  background-color: #e6d2c9 !important;
+}
