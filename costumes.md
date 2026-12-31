@@ -4,38 +4,62 @@ layout: home
 nav_order: 2
 ---
 
+## 衣装
+
 ### ライブ衣装
 
 ||時期|衣装名|主なイベント・配信・グッズ|
 |:---|:---|:---|:---|
-|001|2024.03|デビュー衣装|2024.03.04『KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』[[X](https://x.com/SWEET_STEADY/status/1764676671473652160)]<br>2024.9.29 第9回オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1837809323713744974)]|
-|002|2024.03|ハート衣装|2024.03.21『MARQUEE祭 vol.143』[[OTOTOY](https://ototoy.jp/news/117300)]<br>2024.3.26『ッスッゴイフェス@ALTA KeyStudio』[[X](https://x.com/SWEET_STEADY/status/1772624743960846771)]|
+|001|2024.03|デビュー衣装/初期衣装|2024.03.04『KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』[[X](https://x.com/SWEET_STEADY/status/1764676671473652160)]<br>2024.03.05 『始まりの合図』MV [[YouTube](https://www.youtube.com/watch?v=fWsREw1tgg0)]<br>2024.09.29 第9回オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1837809323713744974)]|
+|002|2024.03|ハート衣装|2024.03.21『MARQUEE祭 vol.143』[[OTOTOY](https://ototoy.jp/news/117300)]<br>2024.03.26『ッスッゴイフェス@ALTA KeyStudio』[[X](https://x.com/SWEET_STEADY/status/1772624743960846771)]|
 |003|2024.04|デビュー1ヶ月記念衣装|2024.04.13『SWEET STEADYデビュー1ヶ月記念イベント』[[X](https://x.com/SWEET_STEADY/status/1779097822534778965)]<br>2024.5.25 第4回オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1791438925967532238)]|
 |004|2024.06|1stワンマン衣装|2024.06.09 『SWEET STEADY 1stワンマンライブ -始まりの合図-』[[X](https://x.com/SWEET_STEADY/status/1800126862586483086)]|
 |005|2024.06|1stワンマンアンコール衣装|2024.06.09 『SWEET STEADY 1stワンマンライブ -始まりの合図-』[[X](https://x.com/SWEET_STEADY/status/1799772647280214414)]<br>2025.03.23 大特典会[[X](https://x.com/SWEET_STEADY/status/1903733803643990351)]|
 |006|2024.08|カワラボアレンジ衣装|2024.08.04 『TIF2024 KAWAII LAB.ステージ』[[X](https://x.com/SWEET_STEADY/status/1820030745727091015)]|
-|007|2024.10|アー写衣装/ダイヤモンド衣装|2024.10.20 新衣装解禁 [[X](https://x.com/SWEET_STEADY/status/1847895141669097950)]|
+|007|2024.10|アー写衣装/ダイヤモンド衣装|2024.10.20 新衣装解禁 [[X](https://x.com/SWEET_STEADY/status/1847895141669097950)]<br>2024.12.18 『ダイヤモンドデイズ』MV [[YouTube](https://www.youtube.com/watch?v=SKTeO4dzpSs)]|
 |008|2025.02|Kアリーナ衣装/パール衣装|2025.02.22 『KAWAII LAB. 3rd Anniversary Special LIVE〜わたし“たち”の一番かわいいところ〜supported by UP-T』[[X](https://x.com/SWEET_STEADY/status/1893267454698365102)]<br>2025.03.28 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1901242436049084738)]
 |009|2025.04|SWEET BLOOMツアー衣装|2025.04.12他 『SWEET STEADY 1st ANNIVERSARY TOUR 2025 「SWEET BLOOM』」』[[X](https://x.com/SWEET_STEADY/status/1911321081899831797)]<br>2025.05.06 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1917156918881063242)]|
 |010|2025.05|カワラボグラフィック衣装|2025.05.24 『KAWAII LAB. SESSION Vol.13 in 幕張』[[X](https://x.com/SWEET_STEADY/status/1926205315155886117)]|
-|011|2025.07|YAKIMOCHIアー写衣装|2025.07.30 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1948616703665209522)]|
+|011|2025.07|YAKIMOCHIアー写衣装|2025.07.18 『YAKIMOCHI』MV [[YouTube](https://www.youtube.com/watch?v=TUkDx3RjwqU&list=PLB9UbbardDy_UiZXGIVKUvTJVbnDu6gjk)]<br>2025.07.30 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1948616703665209522)]|
 |012|2025.07|夏衣装2025|2025.07.20 『ASOBISYSTEM 18th Anniversary ASOBIEXPO 2025』[[X](https://x.com/SWEET_STEADY/status/1946844693310128293)]<br>2025.08.27 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1958378612924805387)]|
 |013|2025.07|幕張Summer衣装|2025.07.21 『KAWAII LAB. SESSION vol.15 in 幕張 SUMMER』[[X](https://x.com/SWEET_STEADY/status/1947223971780518257)]|
-|014|2025.11|Collection衣装|2024.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1985660050661392627)]|
-|015|2025.11|すいこれツアーアンコールスカート|2024.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X]()]<br>2026.10.11 大特典会[[X](https://x.com/SWEET_STEADY/status/2109165809180532987)]|
+|014|2025.11|Collection衣装|2024.11.04他 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1985660050661392627)]|
+|015|2025.11|すいこれツアーアンコールスカート|2024.11.04他 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X]()]<br>2026.10.11 大特典会[[X](https://x.com/SWEET_STEADY/status/2109165809180532987)]|
 |016|2025.12|クリスマス衣装2025|2025.12.17 『KAWAII LAB. SESSION vol.17』[[X](https://x.com/SWEET_STEADY/status/1999494275156119800)]|
+|017|2026.02|4th Anniversary衣装|2026.02.11 『KAWAII LAB. 4th Anniversary Special LIVE 〜 KAWAII LAB. SESSION vol.19〜』[[X](https://x.com/SWEET_STEADY/status/2021576689877483822)]<br>2026.08.07 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2083508042021437530)]|
+|018|2026.02|SWEET STEP衣装|2026.02.22 『SWEET STEP』MV [[YouTube](https://www.youtube.com/watch?v=1546cwoU6Wg)]<br>2026.04.07 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2041339261522530502)]|
+|019|2026.03|リボン衣装|2026.03.15 『AGESTOCK2026』[[X](https://github.com/naranonori/test_site1/edit/main/costumes.md)]<br>2026.05.27 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2056253454314774847)]|
+|020|2026.04|SWEET STEP 2周年ver.|2026.04.04他 『SWEET STEADY 2nd ANNIVERSARY LIVE』[[X](https://x.com/SWEET_STEADY/status/2043902067819847826)]|
+|021|2026.04|ブーケ衣装|2026.04.04他 『SWEET STEADY 2nd ANNIVERSARY LIVE』[[X](https://x.com/SWEET_STEADY/status/2044702345418703020)]|
+|022|2026.04|ユニフォームワンピース衣装|2026.04.04他 『SWEET STEADY 2nd ANNIVERSARY LIVE』[[X](https://x.com/SWEET_STEADY/status/2040737626475593890)]<br>2026.05.05 大特典会[[X](https://x.com/SWEET_STEADY/status/2049715371289235658)]|
+|023|2026.07|KAWAII LAB. Summer衣装|2026.07.10 『KAWAII LAB. SESSION 2026 SUMMER』[[X](https://x.com/SWEET_STEADY/status/2075918365567369228)]|
+|024|2026.07|サマーガーデン衣装|2026.07.19 『JOIN ALIVE 2026』[[X](https://x.com/SWEET_STEADY/status/2078757774750892212)]|
+|025|2026.08|サマーエレガント衣装|『LuckyFes’26』 [[X](https://x.com/SWEET_STEADY/status/2086067893750665499)]|
+|026|2026.08|STEADY → REVOLUTION衣装|2026.08.23 『SWEET STEADY ARENA LIVE 2026 -SUMMER- STEADY → REVOLUTION』[[X](https://x.com/SWEET_STEADY/status/2092854623669559757)]|
+|027|2026.08|フラワーケーキ衣装|2026.08.23 『SWEET STEADY ARENA LIVE 2026 -SUMMER- STEADY → REVOLUTION』[[X](https://x.com/SWEET_STEADY/status/2091821281893322952)]<br>2026.09.06 大特典会[[X](https://x.com/SWEET_STEADY/status/2096457678016884800)]|
+|028|2026.08|STEADY → REVOLUTIONアンコール衣装|2026.08.23 『SWEET STEADY ARENA LIVE 2026 -SUMMER- STEADY → REVOLUTION』<br>2026.09.06 ｜大特典会[[X](https://x.com/SWEET_STEADY/status/2096525802158559614)]|
+|029|2026.11|Sparkle衣装|2026.11.13他 『SWEETSTEADY JAPAN TOUR 2026 - WINTER - Snow Sparkle』[[X](https://x.com/SWEET_STEADY/status/2133887550960054769)]|
+|030|2026.11|Snow衣装|2026.11.13他 『SWEETSTEADY JAPAN TOUR 2026 - WINTER - Snow Sparkle』[[X動画](https://x.com/SWEET_STEADY/status/2136341169567088691)]|
+|031|2026.11|Snow Sparkleアンコール衣装|2026.11.13他 『SWEETSTEADY JAPAN TOUR 2026 - WINTER - Snow Sparkle』[[X](https://x.com/SWEET_STEADY/status/2121208173382230452)]|
+|032|2026.12|クリスマス衣装2026|2026.12.12他 『KAWAII LAB. Christmas SESSION 2026』[[X](https://x.com/SWEET_STEADY/status/2131712410742583535)]<br>2026.12.15 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2132656895852970304)]|
+|033|2026.12|ビジューフェアリー衣装|2026.12.30 『第68回 輝く！日本レコード大賞』[[X](https://x.com/SWEET_STEADY/status/2138232371728290029)]|
 
 ### MV衣装
 
 ||時期|衣装名|主なイベント・配信・グッズ|
 |:---|:---|:---|:---|
-|001|2024.03|始まりの合図MVステージ衣装||
-|002|2024.03|始まりの合図MV私服衣装||
-|003|2024.06|ぱじゃまぱーてぃー！MVぱじゃま衣装|||
-|004|2024.06|ぱじゃまぱーてぃー！MVドレス衣装|2024.07.23 第6回オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1813912425223299147)]|
-|005|2024.12|ダイヤモンドデイズMV制服衣装|2024.01.24 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1879170451009941918)]|
-|006|2025.04|なんてねっ！MVスタイリング衣装||
-|007|2025.04|ぐっじょぶ！MVスタイリング衣装||
+|001|2024.03|始まりの合図MV私服衣装|2024.03.05 『始まりの合図』MV [[YouTube](https://www.youtube.com/watch?v=fWsREw1tgg0)]|
+|002|2024.06|ぱじゃまぱーてぃー！MVドレス衣装|2024.06.18 『ぱじゃままーてぃー！』MV [[YouTube](https://www.youtube.com/watch?v=FRAAHGDBppI)]<br>2024.07.23 第6回オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1813912425223299147)]|
+|003|2024.06|ぱじゃまぱーてぃー！MVぱじゃま衣装|2024.06.18 『ぱじゃままーてぃー！』MV [[YouTube](https://www.youtube.com/watch?v=FRAAHGDBppI)]|
+|004|2024.12|ダイヤモンドデイズMV制服衣装|2024.01.24 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1879170451009941918)]|
+|005|2025.04|なんてねっ！MVスタイリング衣装||
+|006|2025.04|ぐっじょぶ！MVスタイリング衣装||
+|007|2026.02|白衣衣装|2026.02.05 『CHU CHU CHU研究中！』MV[[YouTube](https://www.youtube.com/watch?v=qOPuWoK-pHY)]|
+|008|2026.02|SWEET STEP MVスタイリング衣装|2026.02.22 『SWEET STEP』MV [[YouTube](https://www.youtube.com/watch?v=1546cwoU6Wg)]<br>2026.03.06 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2027583465127113124)]<br>2026.03.29 大特典会[[X](https://x.com/SWEET_STEADY/status/2038115183001014377)]|
+|009|2026.04|Melodies MV衣装|2026.03.25 『Melodies』MV [[YouTube](https://www.youtube.com/watch?v=PzBxgcf_4ps)]<br>2026.03.29 大特典会[[X](https://x.com/SWEET_STEADY/status/2038167823747576171)]<br>2026.04.27 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2046497288261144991)]|
+|010|2026.06|とびきりドラマティカMV衣装|2026.06.12 『とびきりドラマティカ』MV [[YouTube](https://www.youtube.com/watch?v=0n7vtYrKhas)]<br>2026.06.13 大特典会[[X](https://x.com/SWEET_STEADY/status/2065652751477117276)]<br>2026.06.23 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2065675533787222313)]|
+|011|2026.08|気味が悪いんだからねっMV衣装|2026.08.10 『気味が悪いんだからねっ』MV [[YouTube](https://www.youtube.com/watch?v=gM6-rw_m0pY)],[[X](https://x.com/SWEET_STEADY/status/2079763374913556905)]|
+|012|2026.09|ちょーだいHAPPY！MVスタイリング衣装|2026.09.21 『ちょーだいHAPPY！』[[YouTube](https://www.youtube.com/watch?v=Q5saio_ig6Y)]<br>2026.10.23 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2109886854187376893)]|
 
 ### コラボ衣装
 
@@ -45,8 +69,10 @@ nav_order: 2
 |002|2024.10|LARME衣装|2024.10.05 『LARME Fes vol.1』[[X](https://x.com/SWEET_STEADY/status/1842429195739427138)]|
 |003|2024.11|styling 2024AW衣装|2024.11.25 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1859103659642286475)]|
 |004|2025.05|LARME × Kアリ コラボ衣装|2025.05.14 『Lovers book by LARME リリースイベント、LARME×オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1922285379581100299)]|
-|005|2026.06|merry jenny衣装|2025.06.01 『SWEET STEADY 男性/女性限定ライブ in 原宿 - STEADY LOUNGE - presents iCON DOLL LOUNGE 2025』[[X](https://x.com/SWEET_STEADY/status/1929167785827147859)]<br>2025.06.04 『POP UP SHOP BY iCON DOLL LOUNGE 2025 来店イベント』[[X](https://x.com/SWEET_STEADY/status/1929861212638269897)]|
-|006|2025.10|LARME衣装|2025.10.05 『LARME fes vol.1』[[X](https://x.com/SWEET_STEADY/status/1842429195739427138)]|
+|005|2025.06|merry jenny衣装|2025.06.01 『SWEET STEADY 男性/女性限定ライブ in 原宿 - STEADY LOUNGE - presents iCON DOLL LOUNGE 2025』[[X](https://x.com/SWEET_STEADY/status/1929167785827147859)]<br>2025.06.04 『POP UP SHOP BY iCON DOLL LOUNGE 2025 来店イベント』[[X](https://x.com/SWEET_STEADY/status/1929861212638269897)]|
+|006|2025.10|LARME FES ’25衣装|2025.10.05 『LARME FES ’25』[[X](https://x.com/SWEET_STEADY/status/1982380793495454054)]|
+|007|2026.10|SWEET STEADY lovers book by LARME表紙衣装|2026.10.05 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2106927357198041382)]|
+|008|2026.11|LARME FES ’26衣装|2026.11.07 『LARME FES ’26』[[X](https://x.com/SWEET_STEADY/status/2119019414603583647)]|
 
 ### 生誕祭衣装
 
@@ -65,8 +91,9 @@ nav_order: 2
 |005|2025.01|振袖2025|生写真[[X](https://x.com/SWEET_STEADY/status/1874275112029216891)]|
 |006|2025.02|バレンタイン衣装2025|2025.02.04 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1884549550565646526)]|
 |007|2025.08|浴衣2025|LARMEコラボ浴衣すきくじ[[X](https://x.com/SWEET_STEADY/status/1962776372562284880)]|
-|008|2025.10|ハロウィン仮装|2025.10.12 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1851531048863379685)],[[X](https://x.com/SWEET_STEADY/status/2116500450400936187)]|
+|008|2025.10|ハロウィン仮装2025|2025.10.12 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1851531048863379685)],[[X](https://x.com/SWEET_STEADY/status/2116500450400936187)]|
 |009|2026.01|振袖2026|2026.01.03 ショート動画[[X](https://x.com/SWEET_STEADY/status/2007399036135805199)]<br>生写真[[X](https://x.com/SWEET_STEADY/status/2018519826264674810)]|
-|010|2026.07|浴衣2026|浴衣すきくじ[[X](https://x.com/SWEET_STEADY/status/2089683740398137555)]|
-|011|2026.10|ハロウィン仮装|ハロウィンすきくじ[[X](https://x.com/SWEET_STEADY/status/2116500450400936187)]
+|010|2026.01|ユニフォーム|2026.01.28 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/2016354213723570196)]|
+|011|2026.07|浴衣2026|浴衣すきくじ[[X](https://x.com/SWEET_STEADY/status/2089683740398137555)]|
+|012|2026.10|ハロウィン仮装2026|ハロウィンすきくじ[[X](https://x.com/SWEET_STEADY/status/2116500450400936187)]
 
