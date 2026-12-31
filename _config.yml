@@ -3,7 +3,7 @@ description: test
 theme: just-the-docs
 
 url: https://naranonori.github.io
-baseurl: /test_site1
+baseurl: /suisute-archives
 
 # aux_links:
 #   Template Repository: https://github.com/just-the-docs/just-the-docs-template
