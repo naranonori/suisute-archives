@@ -1,0 +1,38 @@
+---
+title: Songs
+layout: home
+nav_order: 2
+---
+
+## 楽曲
+
+### SWEET STEADY
+
+|タイトル|初披露|配信日|収録盤|
+|:---|:---|:---|:---|
+|始まりの合図|2024.03.04 『KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』 [[OTOTOY](https://ototoy.jp/news/117022)]|2024.03.01|1st Digital Single|
+|始まりの合図(再録)||2024.12.18|1st Single CD|
+|ハートの魔法|2024.03.04 『KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』 [[OTOTOY](https://ototoy.jp/news/117022)]|2024.03.29|2nd Digital Single|
+|ハートの魔法(再録)||2026.03.25|3rd Single CD|
+|なんてねっ！|2024.03.04 『KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』 [[OTOTOY](https://ototoy.jp/news/117022)]|2024.04.05|3rd Digital Single|
+|なんてねっ！(再録)||2024.12.18|1st Single CD|
+|ミチシルベ|2024.03.04 KAWAII LAB. SESSION vol.7 〜SWEET STEADY〜』 [[OTOTOY](https://ototoy.jp/news/117022)]|2024.04.14|4th Digital Single|
+|ミチシルベ(再録)||2024.12.18|1st Single CD|
+|Call me, Tell me|2026.04.13 『デビュー1ヶ月記念イベント』[[X](https://x.com/SWEET_STEADY/status/1874091577209217412)]|2024.05.24|5th Digital Single|
+|Call me, Tell me(再録)||2025.08.20|2nd Single CD|
+|Sweet Cafe|2026.04.13 『デビュー1ヶ月記念イベント』[[X](https://x.com/SWEET_STEADY/status/1874091577209217412)]|2024.05.24|5th Digital Single|
+|Sweet Cafe(再録)||2026.03.25|3rd Single CD|
+|ぱじゃまぱーてぃー！|2026.06.09 『1stワンマンライブ -始まりの合図-[[X](https://x.com/SWEET_STEADY/status/1874091577209217412)]|2024.06.10|6th Digital Single|
+|ぱじゃまぱーてぃー！(再録)||2024.12.18|1st Single CD|
+|おねがいペンタス|2026.06.09 『1stワンマンライブ -始まりの合図-[[X](https://x.com/SWEET_STEADY/status/1811750094141817068)]|2024.07.10|7th Digital Single|
+|おねがいペンタス(再録)||2026.03.25|3rd Single CD|
+|ワガママ|2026.06.09 『1stワンマンライブ -始まりの合図-[[X](https://x.com/SWEET_STEADY/status/1874091577209217412)]|2024.12.18|1st Single CD|
+|新世界クレッシェンド|2024.08.26 『SWEET STEADY 単独ぱーてぃー！Vol.1』[[X](https://x.com/SWEET_STEADY/status/1828053494848450590)]|2024.08.27|8th Digital Single|
+|ダイヤモンドデイズ	|2024.08.26 『SWEET STEADY 単独ぱーてぃー！Vol.1』[[X](https://x.com/SWEET_STEADY/status/1860643067839311998)|2024.12.18|1st Single CD|
+|SWEET BLOOM|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』[[X](https://x.com/SWEET_STEADY/status/1916850005056561415)]|2025.04.09<br>2025.08.209th |9th Digital Single<br>2nd Single CD|
+|ぐっじょぶ！|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』|2025.04.28<br>2025.08.20|10th Digital Single<br>2nd Single CD|
+|なりたい私|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』|2025.08.20|2nd Single CD|
+|YAKIMOCHI|2025.06.22 『KAWAII LAB. SESSION in 沖縄』[[X](https://x.com/SWEET_STEADY/status/1936737391999607139)]|2025.06.11<br>2025.08.20|11th Digital Single|2nd Single CD|
+|ファンファーレ|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』|2025.10.17|12th Digital Single|
+|すいすてたいむ|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1986426570945577262)]|2025.10.17|12th Digital Single|
+|カワイイコレクション|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1985681858902753304)]|2025.11.04|13th Digital Single|
