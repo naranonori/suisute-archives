@@ -1,7 +1,7 @@
 ---
 title: Costumes
 layout: home
-nav_order: 2
+nav_order: 3
 ---
 
 ## 衣装
@@ -18,7 +18,7 @@ nav_order: 2
 |006|2024.08|カワラボアレンジ衣装|2024.08.04 『TIF2024 KAWAII LAB.ステージ』[[X](https://x.com/SWEET_STEADY/status/1820030745727091015)]|
 |007|2024.10|アー写衣装/ダイヤモンドデイズ衣装|2024.10.20 新衣装解禁 [[X](https://x.com/SWEET_STEADY/status/1847895141669097950)]<br>2024.12.18 『ダイヤモンドデイズ』MV [[YouTube](https://www.youtube.com/watch?v=SKTeO4dzpSs)]|
 |008|2025.02|Kアリーナ衣装/パール衣装|2025.02.22 『KAWAII LAB. 3rd Anniversary Special LIVE〜わたし“たち”の一番かわいいところ〜supported by UP-T』[[X](https://x.com/SWEET_STEADY/status/1893267454698365102)]<br>2025.03.28 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1901242436049084738)]
-|009|2025.04|SWEET BLOOMツアー衣装|2025.04.12他 『SWEET STEADY 1st ANNIVERSARY TOUR 2025 「SWEET BLOOM』」』[[X](https://x.com/SWEET_STEADY/status/1911321081899831797)]<br>2025.04.29 『ぐっじょぶ！』MV [[YouTube](https://www.youtube.com/watch?v=O5Wf4tRUZ9k)]<br>2025.05.06 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1917156918881063242)]|
+|009|2025.04|SWEET BLOOMツアー衣装|2025.04.12他 『SWEET STEADY 1st ANNIVERSARY TOUR 2025 「SWEET BLOOM」』[[X](https://x.com/SWEET_STEADY/status/1911321081899831797)]<br>2025.04.29 『ぐっじょぶ！』MV [[YouTube](https://www.youtube.com/watch?v=O5Wf4tRUZ9k)]<br>2025.05.06 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1917156918881063242)]|
 |010|2025.04|SWEET BLOOMツアーアンコール衣装|2024.11.04他 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1916815907726463106)]|
 |011|2025.05|カワラボグラフィック衣装|2025.05.24 『KAWAII LAB. SESSION Vol.13 in 幕張』[[X](https://x.com/SWEET_STEADY/status/1926205315155886117)]|
 |012|2025.07|YAKIMOCHIアー写衣装|2025.07.18 『YAKIMOCHI』MV [[YouTube](https://www.youtube.com/watch?v=TUkDx3RjwqU&list=PLB9UbbardDy_UiZXGIVKUvTJVbnDu6gjk)]<br>2025.07.30 オンライン特典会[[X](https://x.com/SWEET_STEADY/status/1948616703665209522)]|
