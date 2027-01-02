@@ -29,11 +29,11 @@ nav_order: 2
 |おねがいペンタス(再録)||2026.03.25|3rd Single CD||[[LIVE](https://www.youtube.com/watch?v=leTCaV0kipY)]|
 |ワガママ|2026.06.09 『1stワンマンライブ -始まりの合図-[[X](https://x.com/SWEET_STEADY/status/1874091577209217412)]|2024.12.18|1st Single CD|||
 |新世界クレッシェンド|2024.08.26 『SWEET STEADY 単独ぱーてぃー！Vol.1』[[X](https://x.com/SWEET_STEADY/status/1828053494848450590)]|2024.08.27|8th Digital Single||[[MV](https://www.youtube.com/watch?v=RPWkuRQYWA0)]|
-|ダイヤモンドデイズ	|2024.08.26 『SWEET STEADY 単独ぱーてぃー！Vol.1』[[X](https://x.com/SWEET_STEADY/status/1860643067839311998)|2024.12.18|1st Single CD||[[MV](https://www.youtube.com/watch?v=SKTeO4dzpSs)]|
+|ダイヤモンドデイズ	|2024.08.26 『SWEET STEADY 単独ぱーてぃー！Vol.1』[[X](https://x.com/SWEET_STEADY/status/1860643067839311998)]|2024.12.18|1st Single CD||[[MV](https://www.youtube.com/watch?v=SKTeO4dzpSs)]|
 |SWEET BLOOM|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』[[X](https://x.com/SWEET_STEADY/status/1916850005056561415)]|2025.04.09<br>2025.08.209th |9th Digital Single<br>2nd Single CD||[[LIVE](https://www.youtube.com/watch?v=_nt-UNopMCM)]|
 |ぐっじょぶ！|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』|2025.04.28<br>2025.08.20|10th Digital Single<br>2nd Single CD||[[MV](https://www.youtube.com/watch?v=O5Wf4tRUZ9k)]|
 |なりたい私|2025.04.12 『SWEET STEADY 1st ANNIVERSARY TOUR 2025「SWEET BLOOM」』|2025.08.20|2nd Single CD||[[LIVE](https://www.youtube.com/watch?v=4yk_XtvLmHE&t=1472s)]|
-|YAKIMOCHI|2025.06.22 『KAWAII LAB. SESSION in 沖縄』[[X](https://x.com/SWEET_STEADY/status/1936737391999607139)]|2025.06.11<br>2025.08.20|11th Digital Single<br>2nd Single CD||[[MV](https://www.youtube.com/watch?v=TUkDx3RjwqU&list=PLB9UbbardDy_UiZXGIVKUvTJVbnDu6gjk)]|
+|YAKIMOCHI|2025.06.22 『KAWAII LAB. SESSION in 沖縄』[[X](https://x.com/SWEET_STEADY/status/1936737391999607139)]|2025.06.11<br>2025.08.20|11th Digital Single<br>2nd Single CD||[[MV](https://www.youtube.com/watch?v=TUkDx3RjwqU)]|
 |ファンファーレ|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』|2025.10.17|12th Digital Single||[[Lyric Video](https://www.youtube.com/watch?v=XUJKdNuQtCE)]|
 |すいすてたいむ|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1986426570945577262)]|2025.10.17|12th Digital Single||[[LIVE](https://www.youtube.com/watch?v=jJ4MU71AZNQ)]|
 |カワイイコレクション|2025.11.04 『SWEET STEADY JAPAN TOUR 2025 -AUTUMN-「Collection」』[[X](https://x.com/SWEET_STEADY/status/1985681858902753304)]|2025.11.04|13th Digital Single||[[MV](https://www.youtube.com/watch?v=PXMessDoNeo)]|
@@ -49,3 +49,4 @@ nav_order: 2
 |ハートレスキューミー|2026.11.13 『SWEETSTEADY JAPAN TOUR 2026 - WINTER - Snow Sparkle』[[X](https://x.com/SWEET_STEADY/status/2121499026172637249)]|2026.10.14|20th Digital Single|[[X](https://x.com/SWEET_STEADY/status/2110026523420078383)]|[[Dance](https://www.youtube.com/watch?v=Xyg454z_b20)]|
 |Snow Sparkle|2026.11.13 『SWEETSTEADY JAPAN TOUR 2026 - WINTER - Snow Sparkle』|2026.11.13|21th Digital Single|[[X](https://x.com/SWEET_STEADY/status/2120898160256311443)]|[[MV](https://www.youtube.com/watch?v=yKv6tiAk-YA)]|
 
+作詞・作曲・編曲・振付は[公式サイト](https://sweetsteady.asobisystem.com/discography/)や[Wikipedia](https://ja.wikipedia.org/wiki/SWEET_STEADY#%E4%BD%9C%E5%93%81)を参照
